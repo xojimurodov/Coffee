@@ -1,0 +1,291 @@
+.footer {
+  margin-top: 400px;
+  background-color: #2C343E;
+}
+.footer__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+  padding: 85px;
+}
+.footer__img {
+  width: 236px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #FEFCF7;
+  box-shadow: 0px 1px 5px black;
+}
+
+.navbar {
+  padding: 40px 0;
+  display: flex;
+  justify-content: space-between;
+}
+.navbar__menu {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.navbar__link {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0.923077px;
+  color: #83888f;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fefcf7;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+header,
+section {
+  width: 100%;
+}
+
+.container {
+  width: 1280px;
+  margin: 0 auto;
+}
+
+.intro__title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 72px;
+  color: #fefcf7;
+}
+
+.about__card__text, .intro__text {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #fefcf7;
+  width: 450px;
+  opacity: 0.8;
+}
+
+.about__card__title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 32px;
+  color: #333d4b;
+}
+
+.faq__btn__design, .about__btn {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: #fefcf7;
+  background: #0e8784;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  width: 217px;
+  height: 56px;
+}
+
+.intro__container {
+  background-image: url("/assets/Group 7 (1).png");
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 85px;
+  gap: 24px;
+}
+.intro__title {
+  font-size: 48px;
+}
+.about {
+  margin-top: 177px;
+}
+.about__container {
+  padding: 0px 80px;
+  display: flex;
+  flex-direction: column;
+  background-color: #333D4B;
+  justify-content: center;
+  gap: 70px;
+  height: 653px;
+  border-radius: 10px;
+}
+.about__title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 32px;
+  color: #83888f;
+}
+.about__number {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 72px;
+  color: #fdd6ba;
+}
+.about__img {
+  width: 760px;
+}
+.about__cards {
+  display: flex;
+  align-items: center;
+  gap: 95px;
+}
+.about__card {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.about__card__title {
+  color: white;
+  font-weight: 900;
+  font-size: 32px;
+}
+.about__card__text {
+  width: 285px;
+}
+
+.faq {
+  margin-top: 159px;
+}
+.faq__container {
+  padding: 0 85px;
+  display: flex;
+  align-items: start;
+  gap: 125px;
+}
+.faq__left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.faq__title {
+  font-family: "Fraunces";
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 32px;
+  color: #333d4b;
+  word-spacing: 28px;
+  opacity: 0.25;
+}
+.faq__line {
+  background: #83888f;
+  opacity: 0.25;
+  width: 255px;
+  height: 1px;
+}
+.faq__btn {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.faq__cards__title {
+  font-family: "Fraunces";
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 48px;
+  color: #83888f;
+}
+.faq__card {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+.faq__block {
+  width: 730px;
+  height: 208px;
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 40px;
+  margin-top: 88px;
+  color: #ffffff;
+  background-color: #2c343e;
+  padding: 27px 64px;
+}
+.faq__block__title {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  text-transform: uppercase;
+  color: #ffffff;
+  mix-blend-mode: normal;
+  opacity: 0.5;
+}
+.faq__block__span {
+  color: #0E8784;
+}
+.faq__box {
+  display: flex;
+  gap: 23px;
+}
+.faq__box__container {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  background: #f4f1eb;
+  border-radius: 8px;
+  padding: 32px 28px;
+  width: 228px;
+  height: 250px;
+  transition: all 0.3s ease;
+}
+.faq__box__container:hover {
+  background-color: #0e8784;
+}
+.faq__box__container:hover .faq__box__title,
+.faq__box__container:hover .faq__box__text {
+  color: #ffffff;
+}
+.faq__box__title {
+  font-family: "Fraunces";
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 32px;
+  color: #333d4b;
+  transition: color 0.3s ease;
+}
+.faq__box__text {
+  font-family: "Barlow";
+  font-size: 16px;
+  line-height: 26px;
+  color: #333d4b;
+  transition: color 0.3s ease;
+}/*# sourceMappingURL=create.css.map */

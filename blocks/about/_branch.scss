@@ -1,0 +1,42 @@
+.branch {
+    margin-top: 185px;
+    margin-bottom: -200px;
+    &__container {
+        padding: 85px;
+        display: flex;
+        flex-direction: column;
+        gap: 72px;
+    }
+
+    &__cards {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 95px;
+    }
+
+    &__card {
+        width: 320px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        gap: 45px;    
+    }
+
+    &__title {
+        @extend %title-design;
+        color: #83888F;
+        font-size: 32px;
+    }
+}
+
+.card__title {
+    @extend %card-title;
+    font-size: 36px;
+}
+
+.card__text {
+    @extend %text-design;
+    color: #333D4B;
+}

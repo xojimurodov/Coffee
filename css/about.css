@@ -1,0 +1,195 @@
+.footer {
+  margin-top: 400px;
+  background-color: #2C343E;
+}
+.footer__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+  padding: 85px;
+}
+.footer__img {
+  width: 236px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #FEFCF7;
+  box-shadow: 0px 1px 5px black;
+}
+
+.navbar {
+  padding: 40px 0;
+  display: flex;
+  justify-content: space-between;
+}
+.navbar__menu {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.navbar__link {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0.923077px;
+  color: #83888f;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fefcf7;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+header,
+section {
+  width: 100%;
+}
+
+.container {
+  width: 1280px;
+  margin: 0 auto;
+}
+
+.branch__title, .quality__title, .info__title, .intro__title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 72px;
+  color: #fefcf7;
+}
+
+.card__text, .quality__text, .info__text, .intro__text {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #fefcf7;
+  width: 450px;
+  opacity: 0.8;
+}
+
+.card__title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 32px;
+  color: #333d4b;
+}
+
+.intro__container {
+  background-image: url(/assets/Group\ 7.png);
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 85px;
+  gap: 24px;
+}
+.intro__title {
+  font-size: 48px;
+}
+.info {
+  margin-top: 168px;
+}
+.info__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 85px;
+}
+.info__title {
+  color: #333D4B;
+  font-size: 48px;
+}
+.info__text {
+  color: #333D4B;
+  font-size: 16px;
+}
+.info__right {
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+  width: 540px;
+}
+
+.quality {
+  margin-top: 168px;
+}
+.quality__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 474px;
+  background-color: #2c343e;
+  padding: 85px;
+  position: relative;
+  border-radius: 10px;
+}
+.quality__title {
+  font-size: 40px;
+}
+.quality__img {
+  position: absolute;
+  bottom: 88px;
+  left: 750px;
+}
+
+.branch {
+  margin-top: 185px;
+  margin-bottom: -200px;
+}
+.branch__container {
+  padding: 85px;
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+.branch__cards {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 95px;
+}
+.branch__card {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 45px;
+}
+.branch__title {
+  color: #83888F;
+  font-size: 32px;
+}
+
+.card__title {
+  font-size: 36px;
+}
+
+.card__text {
+  color: #333D4B;
+}/*# sourceMappingURL=about.css.map */

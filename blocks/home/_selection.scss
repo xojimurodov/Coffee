@@ -1,0 +1,47 @@
+.foneText {
+  font-family: "Fraunces";
+  text-align: center;
+  font-size: 220px;
+  font-weight: bold;
+  background: -webkit-linear-gradient(90deg, #ffffff, #9a9a9a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.selection {
+  margin-top: 200px;
+
+  &__img {
+    width: 
+    +255px;
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+    position: relative;
+    bottom: 0;
+
+    :hover {
+      bottom: 10px;
+    }
+  }
+  &__container {
+    position: relative;
+  }
+  &__cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    position: absolute;
+    top: 160px;
+    left: 100px;
+  }
+
+  &__card {
+    @extend %card-design;
+  }
+}
+
+
+.card__title {
+    @extend %card-title;
+}

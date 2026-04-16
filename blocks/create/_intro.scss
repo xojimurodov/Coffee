@@ -1,0 +1,21 @@
+.intro {
+    &__container {
+        background-image: url("/assets/Group\ 7\ \(1\).png");
+        height: 450px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 85px;
+        gap: 24px;
+        
+    }
+
+    &__title {
+        @extend %title-design;
+        font-size: 48px;
+    }
+
+    &__text {
+        @extend %text-design;
+    }
+}

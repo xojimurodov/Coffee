@@ -1,0 +1,28 @@
+.info {
+    margin-top: 168px;
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 85px;
+    }
+
+    &__title {
+        @extend %title-design;
+        color: #333D4B;
+        font-size: 48px;
+    }
+
+    &__text {
+        @extend %text-design;
+        color: #333D4B;
+        font-size: 16px;
+    }
+
+    &__right {
+        display: flex;
+        flex-direction: column;
+        gap: 38px;
+        width: 540px;
+    }
+}

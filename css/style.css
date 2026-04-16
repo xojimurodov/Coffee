@@ -1,0 +1,287 @@
+.footer {
+  margin-top: 400px;
+  background-color: #2C343E;
+}
+.footer__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+  padding: 85px;
+}
+.footer__img {
+  width: 236px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #FEFCF7;
+  box-shadow: 0px 1px 5px black;
+}
+
+.navbar {
+  padding: 40px 0;
+  display: flex;
+  justify-content: space-between;
+}
+.navbar__menu {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.navbar__link {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0.923077px;
+  color: #83888f;
+}
+
+.intro__container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  border-radius: 10px;
+  padding: 117px 80px;
+  background-color: #A2A2A2;
+}
+.intro__title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 72px;
+  color: #fefcf7;
+}
+.intro__text {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #fefcf7;
+  width: 450px;
+  opacity: 0.8;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fefcf7;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+header,
+section {
+  width: 100%;
+}
+
+.container {
+  width: 1280px;
+  margin: 0 auto;
+}
+
+.advantages__title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 72px;
+  color: #fefcf7;
+}
+
+.about__card__text, .advantages__text {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #fefcf7;
+  width: 450px;
+  opacity: 0.8;
+}
+
+.advantages__card, .selection__card {
+  width: 255px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  text-align: center;
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #333d4b;
+}
+
+.about__card__title, .card__title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 32px;
+  color: #333d4b;
+}
+
+.about__btn, .intro__btn {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: #fefcf7;
+  background: #0e8784;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  width: 217px;
+  height: 56px;
+}
+
+.foneText {
+  font-family: "Fraunces";
+  text-align: center;
+  font-size: 220px;
+  font-weight: bold;
+  background: -webkit-linear-gradient(90deg, #ffffff, #9a9a9a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.selection {
+  margin-top: 200px;
+}
+.selection__img {
+  width: 255px;
+  transition: all 0.5s ease-in-out;
+  cursor: pointer;
+  position: relative;
+  bottom: 0;
+}
+.selection__img :hover {
+  bottom: 10px;
+}
+.selection__container {
+  position: relative;
+}
+.selection__cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  position: absolute;
+  top: 160px;
+  left: 100px;
+}
+.advantages {
+  margin-top: 400px;
+}
+.advantages__container {
+  background-color: #333D4B;
+  height: 577px;
+  border-radius: 10px;
+  padding: 100px;
+  display: flex;
+  gap: 32px;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  position: relative;
+}
+.advantages__title {
+  font-size: 40px;
+}
+.advantages__text {
+  width: 540px;
+  text-align: center;
+}
+.advantages__img {
+  width: 72px;
+}
+.advantages__cards {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  top: 350px;
+}
+.advantages__card {
+  width: 350px;
+  height: 382px;
+  background-color: #0E8784;
+  padding: 135px 72px;
+  color: #FEFCF7;
+  border-radius: 8px;
+}
+
+.card__title {
+  color: #FEFCF7;
+}
+
+.about {
+  margin-top: 400px;
+}
+.about__container {
+  padding: 0px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+.about__title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 32px;
+  color: #83888f;
+}
+.about__number {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 72px;
+  color: #fdd6ba;
+}
+.about__img {
+  width: 760px;
+}
+.about__cards {
+  display: flex;
+  align-items: center;
+  gap: 95px;
+}
+.about__card {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.about__card__title {
+  color: #333d4b;
+  font-weight: 900;
+  font-size: 32px;
+}
+.about__card__text {
+  color: #333d4b;
+  width: 285px;
+}/*# sourceMappingURL=style.css.map */

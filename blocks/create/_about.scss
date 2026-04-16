@@ -1,0 +1,61 @@
+.about {
+  margin-top: 177px;
+
+  &__container {
+    padding: 0px 80px;
+    display: flex;
+    flex-direction: column;
+    background-color: #333D4B;
+    justify-content: center;
+    gap: 70px;
+    height: 653px;
+    border-radius: 10px;
+  }
+  &__title {
+    font-family: "Fraunces";
+    font-style: normal;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+    color: #83888f;
+  }
+
+  &__number {
+    font-family: "Fraunces";
+    font-style: normal;
+    font-weight: 900;
+    font-size: 72px;
+    line-height: 72px;
+    color: #fdd6ba;
+  }
+  &__img {
+    width: 760px;
+  }
+
+  &__cards {
+    display: flex;
+    align-items: center;
+    gap: 95px;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  &__btn {
+    @extend %btn-design;
+  }
+
+  &__card__title {
+    @extend %card-title;
+    color: white;
+    font-weight: 900;
+    font-size: 32px;
+  }
+  &__card__text {
+    @extend %text-design;
+    width: 285px;
+  }
+}

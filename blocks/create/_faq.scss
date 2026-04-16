@@ -1,0 +1,131 @@
+.faq {
+  margin-top: 159px;
+
+  &__container {
+    padding: 0 85px;
+    display: flex;
+    align-items: start;
+    gap: 125px;
+  }
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__title {
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+    color: #333d4b;
+    word-spacing: 28px;
+    opacity: 0.25;
+  }
+
+  &__line {
+    background: #83888f;
+    opacity: 0.25;
+    width: 255px;
+    height: 1px;
+  }
+
+  &__btn {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+
+    &__design {
+      @extend %btn-design;
+    }
+  }
+
+  &__cards__title {
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 48px;
+    color: #83888f;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+  }
+
+  &__block {
+    width: 730px;
+    height: 208px;
+    font-family: "Fraunces";
+    font-style: normal;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 40px;
+    margin-top: 88px;
+    color: #ffffff;
+    background-color: #2c343e;
+    padding: 27px 64px;
+
+    &__title {
+      font-family: "Barlow";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 26px;
+      text-transform: uppercase;
+      color: #ffffff;
+      mix-blend-mode: normal;
+      opacity: 0.5;
+    }
+
+    &__span {
+      color: #0E8784;
+    }
+  }
+
+  &__box {
+    display: flex;
+    gap: 23px;
+
+    &__container {
+      display: flex;
+      flex-direction: column;
+      gap: 23px;
+      background: #f4f1eb;
+      border-radius: 8px;
+      padding: 32px 28px;
+      width: 228px;
+      height: 250px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background-color: #0e8784;
+
+        .faq__box__title,
+        .faq__box__text {
+          color: #ffffff;
+        }
+      }
+    }
+
+    &__title {
+      font-family: "Fraunces";
+      font-weight: 900;
+      font-size: 24px;
+      line-height: 32px;
+      color: #333d4b;
+      transition: color 0.3s ease;
+    }
+
+    &__text {
+      font-family: "Barlow";
+      font-size: 16px;
+      line-height: 26px;
+      color: #333d4b;
+      transition: color 0.3s ease;
+    }
+  }
+}
