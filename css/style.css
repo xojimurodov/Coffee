@@ -18,7 +18,6 @@
   top: 0;
   z-index: 1000;
   background-color: #FEFCF7;
-  box-shadow: 0px 1px 5px black;
 }
 
 .navbar {
@@ -44,10 +43,10 @@
 .intro__container {
   display: flex;
   flex-direction: column;
+  background-image: url("/assets/Bitmap (2).png");
   gap: 40px;
   border-radius: 10px;
   padding: 117px 80px;
-  background-color: #A2A2A2;
 }
 .intro__title {
   font-family: "Fraunces";
