@@ -6,17 +6,19 @@
   background: -webkit-linear-gradient(90deg, #ffffff, #9a9a9a);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  position: absolute;
+  bottom: 214px;
+  left: 57px;
+  z-index: -1;
 }
 
 .selection {
   margin-top: 200px;
-
+  position: relative;
   &__img {
-    width: 
-    +255px;
+    width: 255px;
     transition: all 0.5s ease-in-out;
     cursor: pointer;
-    position: relative;
     bottom: 0;
 
     :hover {
@@ -31,9 +33,6 @@
     justify-content: center;
     align-items: center;
     gap: 30px;
-    position: absolute;
-    top: 160px;
-    left: 100px;
   }
 
   &__card {
@@ -41,7 +40,31 @@
   }
 }
 
-
 .card__title {
-    @extend %card-title;
+  @extend %card-title;
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+  .foneText {
+    font-size: 110px;
+    bottom: 800px;
+  }
+
+  .selection {
+    &__cards {
+      width: 570px;
+      flex-wrap: wrap;
+    }
+
+    &__card {
+      display: flex;
+      flex-direction: row;
+      width: 573px;
+      justify-content: space-between;
+    }
+  }
+
+  .card__text {
+    width: 282px;
+  }
 }

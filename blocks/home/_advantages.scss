@@ -29,7 +29,6 @@
     }
 
     &__cards {
-        position: absolute;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -48,7 +47,34 @@
     }
 }
 
-.card__title {
+.card__title2 {
     @extend %card-title;
     color: #FEFCF7;
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+
+.advantages
+{
+    &__cards {
+        flex-wrap: wrap;
+    }
+
+    &__card {
+        width: 573px;
+        height: 180px;
+        flex-direction: row;
+        gap: 55px;
+        padding: 40px;
+    }
+}
+
+.card__text {
+    width: 344px;
+    text-align: start;
+}
+
+.card__title {
+    text-align: start;
+}
 }

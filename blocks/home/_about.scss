@@ -57,3 +57,24 @@
 }
 }
 
+@media (min-width: 768px) and (max-width: 1279px) {
+  .about {
+    &__container {
+      padding: 0px;
+    }
+
+    &__cards {
+      gap: 10px;
+      align-items: start;
+    }
+
+    &__card__text {
+      width: 223px;
+    }
+
+
+    &__img {
+      width: 497px;
+    }
+  }
+}

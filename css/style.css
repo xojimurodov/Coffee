@@ -13,6 +13,14 @@
   width: 236px;
 }
 
+@media (min-width: 768px) and (max-width: 1279px) {
+  .footer__container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    height: 270px;
+  }
+}
 .header {
   position: sticky;
   top: 0;
@@ -45,6 +53,7 @@
   flex-direction: column;
   background-image: url("/assets/Bitmap (2).png");
   gap: 40px;
+  background-repeat: no-repeat;
   border-radius: 10px;
   padding: 117px 80px;
 }
@@ -65,6 +74,22 @@
   color: #fefcf7;
   width: 450px;
   opacity: 0.8;
+}
+@media (min-width: 768px) and (max-width: 1279px) {
+  .intro__container {
+    background-image: url("/assets/Bitmap-tablet.png");
+  }
+  .intro__title {
+    font-family: "Fraunces";
+    font-style: normal;
+    font-weight: 900;
+    font-size: 48px;
+    line-height: 48px;
+    color: #fefcf7;
+  }
+  .intro__text {
+    line-height: 25px;
+  }
 }
 * {
   padding: 0;
@@ -131,7 +156,7 @@ section {
   color: #333d4b;
 }
 
-.about__card__title, .card__title {
+.about__card__title, .card__title2, .card__title {
   font-family: "Fraunces";
   font-style: normal;
   font-weight: 900;
@@ -156,6 +181,11 @@ section {
   height: 56px;
 }
 
+@media (min-width: 768px) and (max-width: 1279px) {
+  .container {
+    width: 689px;
+  }
+}
 .foneText {
   font-family: "Fraunces";
   text-align: center;
@@ -164,16 +194,20 @@ section {
   background: -webkit-linear-gradient(90deg, #ffffff, #9a9a9a);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  position: absolute;
+  bottom: 214px;
+  left: 57px;
+  z-index: -1;
 }
 
 .selection {
   margin-top: 200px;
+  position: relative;
 }
 .selection__img {
   width: 255px;
   transition: all 0.5s ease-in-out;
   cursor: pointer;
-  position: relative;
   bottom: 0;
 }
 .selection__img :hover {
@@ -187,9 +221,25 @@ section {
   justify-content: center;
   align-items: center;
   gap: 30px;
-  position: absolute;
-  top: 160px;
-  left: 100px;
+}
+@media (min-width: 768px) and (max-width: 1279px) {
+  .foneText {
+    font-size: 110px;
+    bottom: 800px;
+  }
+  .selection__cards {
+    width: 570px;
+    flex-wrap: wrap;
+  }
+  .selection__card {
+    display: flex;
+    flex-direction: row;
+    width: 573px;
+    justify-content: space-between;
+  }
+  .card__text {
+    width: 282px;
+  }
 }
 .advantages {
   margin-top: 400px;
@@ -217,7 +267,6 @@ section {
   width: 72px;
 }
 .advantages__cards {
-  position: absolute;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -233,10 +282,29 @@ section {
   border-radius: 8px;
 }
 
-.card__title {
+.card__title2 {
   color: #FEFCF7;
 }
 
+@media (min-width: 768px) and (max-width: 1279px) {
+  .advantages__cards {
+    flex-wrap: wrap;
+  }
+  .advantages__card {
+    width: 573px;
+    height: 180px;
+    flex-direction: row;
+    gap: 55px;
+    padding: 40px;
+  }
+  .card__text {
+    width: 344px;
+    text-align: start;
+  }
+  .card__title {
+    text-align: start;
+  }
+}
 .about {
   margin-top: 400px;
 }
@@ -283,4 +351,20 @@ section {
 .about__card__text {
   color: #333d4b;
   width: 285px;
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+  .about__container {
+    padding: 0px;
+  }
+  .about__cards {
+    gap: 10px;
+    align-items: start;
+  }
+  .about__card__text {
+    width: 223px;
+  }
+  .about__img {
+    width: 497px;
+  }
 }/*# sourceMappingURL=style.css.map */
